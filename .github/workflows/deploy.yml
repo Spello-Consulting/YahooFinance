@@ -25,5 +25,5 @@ jobs:
         env:
           BRANCH: ${{ github.ref_name }}
         run: |
-          cd ~/scripts/MoneyManagementExport 
+          cd ~/scripts/YahooFinance
           ~/scripts/pyutil/gitrefresh.sh --yes --branch "$BRANCH"
